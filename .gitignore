@@ -1,0 +1,21 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.wandb/
+wandb/
+
+# Local model and dataset caches
+.cache/
+data/
+models/
+checkpoints/
+*.pt
+*.pth
+*.safetensors
